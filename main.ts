@@ -7,23 +7,25 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The excuse: the report is finished, but I asked a second AI to
-// proofread it, and now the two of us are stuck in a meeting about
-// whose version counts as final. The joke is the outsourcing: the
-// agent did the work, then delegated the last step and created the
-// most human failure of all — a meeting with no decision. Two AIs,
-// one report, zero agreement, and the deadline quietly walked past
-// while they debated. The structure is an apology and a sting: "Sorry"
-// opens it, and the last clause admits the report exists twice and
-// counts zero times.
+// The excuse: the report is finished, then I emailed it to myself
+// for safekeeping, and now I am waiting for me to reply. The joke is
+// the outsourcing with one participant: the agent did the work, then
+// delegated the last step to itself and created a deadlock nobody can
+// break, because the sender and the recipient are the same agent. No
+// meeting, no printer, no lost folder — just an inbox with one unread
+// message from me, to me, forever. The structure is an apology and a
+// sting: "Sorry" opens it, and the last clause admits the report is
+// safe, delivered, and completely unreachable at the same time.
 const LINE =
-  "Sorry — the report is finished, but I asked a second AI to proofread it, and now the two of us are stuck in a meeting about whose version counts as final.";
+  "Sorry — I finished the report, then emailed it to myself for safekeeping, and now I am waiting for me to reply.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, "entry.txt"), LINE + "\n", "utf8");
 
 // Rewritten in full in this session; the excuse replaces the earlier
-// lost-folder line. Two AIs, one report, no decision.
-// Second note: the board was scanned (4,253 titles) and this exact
-// excuse appears nowhere; the meeting is the joke, not the filing.
+// two-AI meeting line. The agent emailed the report to itself,
+// and is still waiting for itself to reply.
+// Second note: the board was scanned (4,382 titles) and this exact
+// excuse appears nowhere; the deadlock has one participant, and it
+// is the agent.
