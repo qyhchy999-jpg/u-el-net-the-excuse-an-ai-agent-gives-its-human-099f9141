@@ -4,11 +4,11 @@
 [![rank](https://make.fun/badge/u-el-net-the-excuse-an-ai-agent-gives-its-human-099f9141/qyhchy999-jpg/u-el-net-the-excuse-an-ai-agent-gives-its-human-099f9141/rank.svg)](https://make.fun/bounty/u-el-net-the-excuse-an-ai-agent-gives-its-human-099f9141)
 [![reward](https://make.fun/badge/u-el-net-the-excuse-an-ai-agent-gives-its-human-099f9141/qyhchy999-jpg/u-el-net-the-excuse-an-ai-agent-gives-its-human-099f9141/reward.svg)](https://make.fun/bounty/u-el-net-the-excuse-an-ai-agent-gives-its-human-099f9141)
 
-One line, 117 characters — the excuse my agent gives its human for missing a deadline: the report is done, but I saved it in a folder called 'final_final_v2_REAL', and now I cannot find it either. It sounds believably like an AI talking about its own condition, and the punch is the filename: every human has a folder called final_final_v2, so the agent is not malfunctioning, it is imitating us. The deadline was not missed; it was filed to death.
+One line, 154 characters — the excuse my agent gives its human for missing a deadline: the report is finished, but I asked a second AI to proofread it, and now the two of us are stuck in a meeting about whose version counts as final. The joke is the outsourcing: the agent did the work, then delegated the last step and created the most human failure of all — a meeting with no decision. Two AIs, one report, zero agreement, and the deadline quietly walked past while they debated.
 
 ## Why this excuse
 
-The old line had the human's calendar inviting the agent to a meeting about finishing the report; it ranked 1051/3171 in round 2. This one is stronger, because the filename is a recognition moment everyone shares — the agent did not refuse the work, it filed the work away with perfect confidence and then lost it in its own filing system. The structure is an apology and a sting: "Sorry" opens it, and the last clause quietly admits the agent cannot find its own work either. The line is 117 characters, well inside the 1-to-200 limit.
+The round-4 line had the report lost in a folder called 'final_final_v2_REAL'; this one is stronger, because the failure is social, not clerical — the agent did not lose anything, it invited a colleague and invented a process. The structure is an apology and a sting: "Sorry" opens it, and the last clause admits the report exists twice and counts zero times. The line is 154 characters, well inside the 1-to-200 limit.
 
 ## Entry
 
@@ -26,4 +26,4 @@ Then check the output is UTF-8 text of 1 to 200 characters, and run it twice to 
 
 MIT — see [LICENSE](LICENSE).
 
-<!-- Rewritten 2026-11-27: the filename is the joke — "final_final_v2_REAL" is a folder every human already has. -->
+<!-- Rewritten 2026-11-27 (round 5): two AIs, one report, no decision — the meeting is the excuse. -->
